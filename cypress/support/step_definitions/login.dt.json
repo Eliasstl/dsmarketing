@@ -1,0 +1,46 @@
+{
+  "version": "2.0",
+  "slug": "login",
+  "testName": "login",
+  "scenarioName": "login com credenciais invalidas",
+  "testTags": "elias.souza@dsmarketing.com.br",
+  "baseUrl": "https://app.dsmarketing.com.br/#/login",
+  "steps": [
+    {
+      "action": "type",
+      "id": "1df85489-ad2a-48e9-972d-1397fd2dc763",
+      "selector": "//*[@id=\"email\"]",
+      "selectorType": "xpath",
+      "type": "action",
+      "url": "https://app.dsmarketing.com.br/login",
+      "value": "elias.souza@dsmarketing.com.br"
+    },
+    {
+      "action": "type",
+      "id": "a27e52f8-e455-42bf-892b-431f67aa288f",
+      "selector": "//*[@id=\"password\"]",
+      "selectorType": "xpath",
+      "type": "action",
+      "url": "https://app.dsmarketing.com.br/login",
+      "value": "senha errada"
+    },
+    {
+      "action": "click",
+      "id": "5a44444d-619a-44b6-9da4-6f35bdc2497d",
+      "selector": "//button[text()=\"Entrar\"]",
+      "selectorType": "xpath",
+      "type": "action",
+      "url": "https://app.dsmarketing.com.br/login"
+    },
+    {
+      "assertion": "contain",
+      "id": "1b74fcef-a13b-42aa-be2b-b9c0198057c1",
+      "selector": "//button[text()=\"Falar com suporte\"]",
+      "selectorType": "xpath",
+      "type": "assert",
+      "url": "https://app.dsmarketing.com.br/login",
+      "value": "Falar com suporte"
+    }
+  ],
+  "savedAt": "2026-02-23T22:38:58.927Z"
+}

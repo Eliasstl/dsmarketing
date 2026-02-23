@@ -1,0 +1,12 @@
+{
+  "_info": "Dados de teste gerados pelo Dani Teste v2.0.",
+  "baseUrl": "https://app.dsmarketing.com.br/#/login",
+  "testName": "login",
+  "users": [
+    {
+      "username": "usuario_teste",
+      "password": "Senha@123",
+      "role": "admin"
+    }
+  ]
+}
