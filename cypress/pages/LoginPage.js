@@ -12,10 +12,10 @@ export class LoginPage {
   visit() { cy.visit('https://app.dsmarketing.com.br/#/login'); }
 
   // ── Ações ────────────────────────────────────────────────
-  fillEmail(value) { cy.xpath('//*[@id="email"]').should('be.visible').clear().type(value); }
+  fillEmail(value) { this.emailEl.should('be.visible').clear().type(value); }
 
-  fillPassword(value) { cy.xpath('//*[@id="password"]').should('be.visible').clear().type(value); }
+  fillPassword(value) { this.passwordEl.should('be.visible').clear().type(value); }
 
-  entrar() { cy.xpath('//button[text()="Entrar"]').should('be.visible').click(); }
+  entrar() { this.entrarEl.should('be.visible').click(); }
 
 }
